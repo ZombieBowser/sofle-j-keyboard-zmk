@@ -103,7 +103,7 @@ layers:
   - KP 4
   - KP 5
   - KP 6
-  - KP
+  - KP PLUS
   - {t: ']', s: '}'}
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:apple-keyboard-shift$$
