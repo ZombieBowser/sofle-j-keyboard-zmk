@@ -73,7 +73,7 @@ layers:
   - F4
   - F5
   - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
-  - F6
+  - $$mdi:keyboard-esc$$
   - KP NUMLOCK
   - KP DIVIDE
   - KP MULTIPLY
@@ -97,27 +97,27 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - '&mkp MB5'
+  - Ctl+C
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
-  - PG DN
+  - Ctl+PG DN
   - KP 4
   - KP 5
   - KP 6
-  - KP PLUS
-  - {t: ']', s: '}'}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - KP
+  - HOME
   - $$mdi:apple-keyboard-shift$$
   - RGB TOG
-  - RGB EFF
-  - RGB EFR
-  - RGB SPI
-  - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
+  - RGB TOG
   - RGB BRI
+  - RGB BRD
+  - Ctl+V
+  - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
+  - Ctl+PG UP
   - KP 1
   - KP 2
   - KP 3
   - F12
-  - {t: '$$mdi:transfer$$', type: trans}
+  - END
   - $$mdi:volume-off$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
