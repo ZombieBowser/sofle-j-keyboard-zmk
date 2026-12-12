@@ -43,7 +43,7 @@
 			compatible = "zmk,behavior-hold-tap";
 			#binding-cells = <2>;
 			flavor = "hold-preferred";
-			tapping-term-ms = <200>;
+			tapping-term-ms = <100>;
 			hold-while-undecided;
 			bindings = <&mo>, <&none>;
         };
@@ -52,7 +52,7 @@
         td_mo_tog_1: td_mo_tog_1 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-			tapping-term-ms = <200>;
+			tapping-term-ms = <100>;
             bindings = <&mo_none 1 0>, <&tog 1>;
 		};
 			
@@ -60,8 +60,8 @@
         td_mo_tog_2: td_mo_tog_2 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-			tapping-term-ms = <200>;
-            bindings = <&mo_none 2 0>, <&tog 2>;
+			tapping-term-ms = <100>;
+            bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>;
         };
     };
 
@@ -113,7 +113,7 @@
 &trans      &kp GRAVE        &mkp LCLK       &mkp MCLK        &mkp RCLK        &mkp MB4      &mmv MOVE_DOWN   &kp KP_NUM       	&kp KP_N7     	&kp KP_N8      &kp KP_N9        &kp KP_MINUS    &kp EQUAL
 &trans      &kp TILDE        &trans          &trans           &trans           &kp LC(C)     &mmv MOVE_LEFT   &kp LC(PG_DN)     &kp KP_N4     	&kp KP_N5      &kp KP_N6        &kp KP_PLUS  	&kp HOME
 &kp LSHFT   &rgb_ug RGB_TOG  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI &kp LC(X) 	   &kp LC(V) 	 &mmv MOVE_RIGHT  &kp LC(PG_UP) 	&kp KP_N1     	&kp KP_N2      &kp KP_N3        &kp F12         &kp END
-&kp C_MUTE  &trans           &trans          &trans           &td_mo_tog_1    &trans        &mkp LCLK        &td_mo_tog_1 		&kp LSHFT       &kp KP_N0      &trans           &kp KP_DOT
+&kp C_MUTE  &trans           &trans          &trans           &td_mo_tog_1 	   &trans        &mkp LCLK        &td_mo_tog_1 		&kp LSHFT       &kp KP_N0      &trans           &kp KP_DOT
             >;
 
             display-name = "layer1";
