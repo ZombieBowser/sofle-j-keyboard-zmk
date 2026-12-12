@@ -40,19 +40,19 @@
     behaviors {
 		/* 1. Hold-Tap: must use #binding-cells = <2> and parameterless bindings */
         mo_none: mo_none {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "hold-preferred";
-            tapping-term-ms = <200>;
-            bindings = <&mo>, <&none>;
+			compatible = "zmk,behavior-hold-tap";
+			#binding-cells = <2>;
+			flavor = "hold-preferred";
+			tapping-term-ms = <200>;
+			hold-while-undecided;
+			bindings = <&mo>, <&none>;
         };
 
         /* 2. Tap-Dance: pass layer 1 and a dummy 0 for &none */
         td_mo_tog_1: td_mo_tog_1 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-			flavor = "hold-preferred";
-            tapping-term-ms = <200>;
+			tapping-term-ms = <200>;
             bindings = <&mo_none 1 0>, <&tog 1>;
 		};
 			
@@ -60,7 +60,7 @@
         td_mo_tog_2: td_mo_tog_2 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
+			tapping-term-ms = <200>;
             bindings = <&mo_none 2 0>, <&tog 2>;
         };
     };
