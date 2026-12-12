@@ -43,7 +43,7 @@
 			compatible = "zmk,behavior-hold-tap";
 			#binding-cells = <2>;
 			flavor = "hold-preferred";
-			tapping-term-ms = <100>;
+			tapping-term-ms = <200>;
 			hold-while-undecided;
 			bindings = <&mo>, <&none>;
         };
@@ -52,7 +52,7 @@
         td_mo_tog_1: td_mo_tog_1 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-			tapping-term-ms = <100>;
+			tapping-term-ms = <200>;
             bindings = <&mo_none 1 0>, <&tog 1>;
 		};
 			
@@ -60,7 +60,7 @@
         td_mo_tog_2: td_mo_tog_2 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-			tapping-term-ms = <100>;
+			tapping-term-ms = <200>;
             bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>;
         };
     };
