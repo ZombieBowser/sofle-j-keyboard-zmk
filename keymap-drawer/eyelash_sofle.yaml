@@ -116,7 +116,7 @@ layers:
   - KP 1
   - KP 2
   - KP 3
-  - F12
+  - KP ENTER
   - END
   - $$mdi:volume-off$$
   - {t: '$$mdi:transfer$$', type: trans}
