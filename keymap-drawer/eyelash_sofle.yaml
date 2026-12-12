@@ -103,13 +103,13 @@ layers:
   - KP 4
   - KP 5
   - KP 6
-  - KP
+  - KP PLUS
   - HOME
   - $$mdi:apple-keyboard-shift$$
   - RGB TOG
-  - RGB TOG
   - RGB BRI
   - RGB BRD
+  - Ctl+X
   - Ctl+V
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
   - Ctl+PG UP
