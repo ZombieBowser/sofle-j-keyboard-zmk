@@ -106,8 +106,8 @@ layers:
   - KP PLUS
   - HOME
   - $$mdi:apple-keyboard-shift$$
-  - RGB TOG
-  - RGB BRD
+  - {t: '[', s: '{'}
+  - {t: ']', s: '}'}
   - RGB BRI
   - Ctl+X
   - Ctl+V
@@ -119,10 +119,10 @@ layers:
   - KP ENTER
   - END
   - $$mdi:volume-off$$
+  - Gui+Sft+$$mdi:arrow-left-bold$$
+  - Gui+Sft+$$mdi:arrow-right-bold$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - '&td_mo_tog_1'
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:mouse-left-click-outline$$
   - '&td_mo_tog_1'
