@@ -92,12 +92,12 @@ layers:
   - KP 9
   - KP MINUS
   - {t: '=', s: +}
-  - {t: '$$mdi:transfer$$', type: trans}
   - '~'
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - '~'
+  - Ctl+X
   - Ctl+C
+  - Ctl+V
+  - Alt+C
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - Ctl+PG DN
   - KP 4
