@@ -119,8 +119,8 @@ layers:
   - KP ENTER
   - END
   - $$mdi:volume-off$$
-  - Gui+Sft+$$mdi:arrow-left-bold$$
   - Gui+Sft+$$mdi:arrow-right-bold$$
+  - Gui+Sft+$$mdi:arrow-left-bold$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
