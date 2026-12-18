@@ -58,7 +58,7 @@ layers:
   - $$mdi:apple-keyboard-command$$
   - '&td_mo_tog_1'
   - $$mdi:apple-keyboard-option$$
-  - $$mdi:keyboard-space$$
+  - {t: '$$mdi:backspace$$', type: backspace}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - '&td_mo_tog_1'
   - $$mdi:keyboard-space$$
@@ -81,7 +81,7 @@ layers:
   - $$mdi:backspace-reverse-outline$$
   - RGB TOG
   - {t: '`', s: '~'}
-  - $$mdi:mouse-left-click-outline$$
+  - Ctl+W
   - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-right-click-outline$$
   - '&mkp MB4'
