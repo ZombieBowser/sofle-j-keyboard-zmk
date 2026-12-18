@@ -133,11 +133,11 @@
 
         layer_2 {
             bindings = <
-&kp GRAVE   &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4     &mmv MOVE_UP     &kp F6           &kp F7           &kp F8        &kp F9     &kp BACKSPACE     &kp DELETE
-&trans      &kp GRAVE        &mkp LCLK        &kp LC(E)        &mkp RCLK  &kp LC(T)    &mmv MOVE_DOWN   &kp PG_UP        &kp LC(U)        &kp LC(I)     &kp LC(O)  &kp LC(P)         &kp EQUAL
-&trans      &kp TILDE        &trans           &kp LC(D)        &trans     &mkp MB5     &mmv MOVE_LEFT   &kp PG_DN        &rgb_ug RGB_TOG  &kp UP  		&kp LC(L)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-&kp LSHFT   &kp LC(Z)  		 &kp LC(X)  	  &kp LC(C)  	   &kp LC(V)  &kp LC(B)    &mmv MOVE_RIGHT  &rgb_ug RGB_BRD  &kp LEFT  		  &kp DOWN    	&kp RIGHT  &kp F12           &trans
-&kp C_MUTE  &trans           &trans           &trans           &trans     &trans       &mkp LCLK        &trans           &trans           &td_mo_tog_2  &trans     &trans
+&kp GRAVE   &bt BT_SEL 0     &bt BT_SEL 1     &bt BT_SEL 2     &bt BT_SEL 3  &bt BT_SEL 4   &mmv MOVE_UP     &kp F6           &kp F7           &kp F8        &kp F9     &kp BACKSPACE     &kp DELETE
+&trans      &kp GRAVE        &mkp LCLK        &kp LC(E)        &mkp RCLK     &kp LC(T)      &mmv MOVE_DOWN   &kp PG_UP        &kp LC(U)        &kp LC(I)     &kp LC(O)  &kp LC(P)         &kp EQUAL
+&trans      &kp TILDE        &trans           &kp LC(D)        &trans        &mkp MB5       &mmv MOVE_LEFT   &kp PG_DN        &rgb_ug RGB_TOG  &kp UP  		 &kp LC(L)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&kp LSHFT   &kp LC(Z)  		 &kp LC(X)  	  &kp LC(C)  	   &kp LC(V)     &kp LC(B)      &mmv MOVE_RIGHT  &rgb_ug RGB_BRD  &kp LEFT  	   &kp DOWN    	 &kp RIGHT  &kp F12           &trans
+&kp C_MUTE  &trans           &trans           &trans           &trans        &trans         &mkp LCLK        &trans           &trans           &td_mo_tog_2  &trans     &trans
             >;
 
             display-name = "layer2";
