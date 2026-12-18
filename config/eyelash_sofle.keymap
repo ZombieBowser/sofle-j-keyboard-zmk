@@ -120,11 +120,11 @@
 
         layer_1 {
             bindings = <
-&kp ESC			 &kp F1             &kp F2                   &kp F3           &kp F4     &kp F5       &mmv MOVE_UP     &kp ESC        &kp KP_NUMLOCK  &kp KP_DIVIDE  &kp KP_MULTIPLY  &kp BACKSPACE  &kp DELETE
-&rgb_ug RGB_TOG  &kp GRAVE          &kp LC(W)                &mkp MCLK        &mkp RCLK  &mkp MB4     &mmv MOVE_DOWN   &kp LC(PG_UP)  &kp KP_N7       &kp KP_N8      &kp KP_N9        &kp KP_MINUS   &kp EQUAL
-&rgb_ug RGB_BRD  &rgb_ug RGB_BRI    &kp LC(X)                &kp LC(C)        &kp LC(V)  &kp LA(C)    &mmv MOVE_LEFT   &kp LC(PG_DN)  &kp KP_N4       &kp KP_N5      &kp KP_N6        &kp KP_PLUS    &kp HOME
-&kp LSHFT   &kp LBKT                &kp RBKT                 &rgb_ug RGB_BRI  &kp LC(X)  &kp LC(V)    &mmv MOVE_RIGHT  &kp LA(C)  	  &kp KP_N1       &kp KP_N2      &kp KP_N3        &kp KP_ENTER   &kp END
-&kp C_MUTE  &kp LG(LS(LEFT_ARROW))  &kp LG(LS(RIGHT_ARROW))  &trans           &trans     &trans       &mkp LCLK        &td_mo_tog_1   &kp LSHFT       &kp KP_N0      &kp ENTER        &kp KP_DOT
+&kp ESC			 &kp F1             	 &kp F2                   &kp F3           &kp F4     &kp F5       &mmv MOVE_UP     &kp ESC        &kp KP_NUMLOCK  &kp KP_DIVIDE  &kp KP_MULTIPLY  &kp BACKSPACE  &kp DELETE
+&trans  		 &kp GRAVE          	 &kp LC(W)                &mkp MCLK        &mkp RCLK  &mkp MB4     &mmv MOVE_DOWN   &kp LC(PG_UP)  &kp KP_N7       &kp KP_N8      &kp KP_N9        &kp KP_MINUS   &kp EQUAL
+&rgb_ug RGB_BRD  &rgb_ug RGB_BRI    	 &kp LC(X)                &kp LC(C)        &kp LC(V)  &kp LA(C)    &mmv MOVE_LEFT   &kp LC(PG_DN)  &kp KP_N4       &kp KP_N5      &kp KP_N6        &kp KP_PLUS    &kp HOME
+&kp LSHFT   	 &kp LBKT                &kp RBKT                 &rgb_ug RGB_BRI  &kp LC(X)  &kp LC(V)    &mmv MOVE_RIGHT  &kp LA(C)  	  &kp KP_N1       &kp KP_N2      &kp KP_N3        &kp KP_ENTER   &kp END
+&rgb_ug RGB_TOG  &kp LG(LS(LEFT_ARROW))  &kp LG(LS(RIGHT_ARROW))  &trans           &trans     &trans       &mkp LCLK        &td_mo_tog_1   &kp LSHFT       &kp KP_N0      &kp ENTER        &kp KP_DOT
             >;
 
             display-name = "layer1";
