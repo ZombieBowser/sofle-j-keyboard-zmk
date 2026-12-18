@@ -79,7 +79,7 @@ layers:
   - KP MULTIPLY
   - {t: '$$mdi:backspace$$', type: backspace}
   - $$mdi:backspace-reverse-outline$$
-  - RGB TOG
+  - {t: '$$mdi:transfer$$', type: trans}
   - {t: '`', s: '~'}
   - Ctl+W
   - $$mdi:mouse-scroll-wheel$$
@@ -118,7 +118,7 @@ layers:
   - KP 3
   - KP ENTER
   - END
-  - $$mdi:volume-off$$
+  - RGB TOG
   - Gui+Sft+$$mdi:arrow-left-bold$$
   - Gui+Sft+$$mdi:arrow-right-bold$$
   - {t: '$$mdi:transfer$$', type: trans}
