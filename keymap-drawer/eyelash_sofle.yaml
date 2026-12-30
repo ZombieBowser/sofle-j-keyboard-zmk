@@ -81,7 +81,7 @@ layers:
   - $$mdi:backspace-reverse-outline$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '`', s: '~'}
-  - Ctl+W
+  - Sft+Ctl+W
   - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-right-click-outline$$
   - '&mkp MB4'
@@ -146,7 +146,7 @@ layers:
   - $$mdi:backspace-reverse-outline$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '`', s: '~'}
-  - $$mdi:mouse-left-click-outline$$
+  - Sft+Ctl+W
   - Ctl+E
   - $$mdi:mouse-right-click-outline$$
   - Ctl+T
@@ -154,7 +154,7 @@ layers:
   - PG UP
   - Ctl+U
   - Ctl+I
-  - Ctl+O
+  - Sft+Ctl+O
   - Ctl+P
   - {t: '=', s: +}
   - {t: '$$mdi:transfer$$', type: trans}
