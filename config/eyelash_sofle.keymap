@@ -100,6 +100,44 @@
 
             label = "SHIFT_MCLK";
         };
+
+        SaveWorld: Ark_SaveWorld_Macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&kp GRAVE &kp S &kp A &kp V &kp E &kp W &kp O &kp R &kp L &kp D &kp ENTER>;
+        };
+
+        Ghost: Ark_Ghost_Macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&kp GRAVE &kp G &kp H &kp O &kp S &kp T &kp ENTER>;
+        }
+
+    	Walk: Ark_Walk_Macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = < &kp GRAVE &kp W &kp A &kp L &kp K &kp ENTER>;
+        };
+    	Gamma2: Ark_Gamma2_Macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = < &kp GRAVE &kp G &kp A &kp M &kp M &kp A &kp SPACE &kp N2 &kp ENTER>;
+        };
+    	Gamma2_5: Ark_Gamma2_5_Macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = < &kp GRAVE &kp G &kp A &kp M &kp M &kp A &kp SPACE &kp N2 &kp DOT &kp N5 &kp ENTER>;
+        };
     };
 
     keymap {
@@ -133,11 +171,11 @@
 
         layer_2 {
             bindings = <
-&kp GRAVE   &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4     &mmv MOVE_UP     &kp F6           &kp F7           &kp F8        &kp F9         &kp BACKSPACE     &kp DELETE
-&trans      &kp GRAVE        &kp LS(LC(W))    &kp LC(E)        &mkp RCLK  &kp LC(T)    &mmv MOVE_DOWN   &kp PG_UP        &kp LC(U)        &kp LC(I)     &kp LS(LC(O))  &kp LC(P)         &kp EQUAL
-&trans      &kp TILDE        &trans           &kp LC(D)        &trans     &mkp MB5     &mmv MOVE_LEFT   &kp PG_DN        &rgb_ug RGB_TOG  &kp UP  		&kp LC(L)      &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-&kp LSHFT   &kp LC(Z)  		 &kp LC(X)  	  &kp LC(C)  	   &kp LC(V)  &kp LC(B)    &mmv MOVE_RIGHT  &rgb_ug RGB_BRD  &kp LEFT  		  &kp DOWN    	&kp RIGHT      &kp F12           &trans
-&kp C_MUTE  &trans           &trans           &trans           &trans     &trans       &mkp LCLK        &trans           &trans           &td_mo_tog_2  &trans         &trans
+&kp GRAVE       &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_SEL 4    &mmv MOVE_UP        &out OUT_USB        &out OUT_BLE        &bt BT_CLR      &bt BT_CLR_ALL  &kp BACKSPACE       &kp DELETE
+&trans          &kp GRAVE       &kp LS(LC(W))   &kp LC(E)       &mkp RCLK       &kp LC(T)       &mmv MOVE_DOWN      &kp PG_UP           &kp LC(U)           &kp LC(I)       &kp LS(LC(O))   &kp LC(P)           &kp EQUAL
+&trans          &kp TILDE       &trans          &kp LC(D)       &trans          &mkp MB5        &mmv MOVE_LEFT      &kp PG_DN           &rgb_ug RGB_TOG     &kp UP  		&kp LC(L)       &kp LEFT_BRACKET    &kp RIGHT_BRACKET
+&kp LSHFT       &kp LC(Z)       &kp LC(X)       &kp LC(C)       &kp LC(V)       &kp LC(B)       &mmv MOVE_RIGHT     &rgb_ug RGB_BRD     &kp LEFT  		    &kp DOWN    	&kp RIGHT       &kp F12             &trans
+&kp C_MUTE      &trans          &trans          &trans          &trans          &trans          &mkp LCLK           &trans              &trans              &td_mo_tog_2    &trans          &trans
             >;
 
             display-name = "layer2";
@@ -146,11 +184,11 @@
 
         layer_3 {
             bindings = <
-&kp TILDE  &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &mmv MOVE_UP     &kp F6  &kp F7  &kp F8      &kp F9     &kp F10      &trans
-&trans     &bt BT_CLR    &bt BT_CLR_ALL  &trans        &trans        &trans          &mmv MOVE_DOWN   &trans  &trans  &kp F11     &kp F12    &kp UNDER    &kp PLUS
-&trans     &out OUT_USB  &out OUT_BLE    &trans        &trans        &trans          &mmv MOVE_LEFT   &trans  &trans  &trans      &trans     &kp LBRC     &kp RBRC
-&trans     &sys_reset    &trans          &bootloader   &trans        &trans          &mmv MOVE_RIGHT  &trans  &trans  &sys_reset  &soft_off  &bootloader  &trans
-&trans     &trans        &trans          &trans        &trans        &trans          &mkp LCLK        &trans  &trans  &trans      &trans     &trans
+&trans       &trans       &trans       &sys_reset       &soft_off       &bootloader              &mmv MOVE_UP       &bootloader       &soft_off       &sys_reset       &trans       &trans       &trans
+&trans       &trans       &trans       &trans           &trans          &trans                   &mmv MOVE_DOWN     &trans            &trans          &trans           &trans       &trans       &trans
+&trans       &trans       &trans       &trans           &trans          &trans                   &mmv MOVE_LEFT     &trans            &trans          &trans           &trans       &trans       &trans
+&trans       &trans       &trans       &trans           &trans          &trans                   &mmv MOVE_RIGHT    &trans            &trans          &trans           &trans       &trans       &trans
+&trans       &trans       &trans       &trans           &trans          &trans                   &mkp LCLK          &trans            &trans          &trans           &trans       &trans
             >;
 
             display-name = "layer3";
