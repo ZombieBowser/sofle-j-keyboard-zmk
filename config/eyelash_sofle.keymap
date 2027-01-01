@@ -63,7 +63,7 @@
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&mo_none 1 0>, <&tog 1>;
+            bindings = <&mo_none 1 0>, <&tog 1>, <&tog 2>, <&tog 3>, <&tog 4>;
         };
 
         /* 3. Tap-Dance: pass layer 2 and a dummy 0 for &none */
@@ -72,7 +72,7 @@
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>;
+            bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>, <&tog 4>;
         };
     };
 
@@ -115,7 +115,7 @@
             wait-ms = <10>;
             tap-ms = <10>;
             bindings = <&kp GRAVE &kp G &kp H &kp O &kp S &kp T &kp ENTER>;
-        }
+        };
 
     	Walk: Ark_Walk_Macro {
             compatible = "zmk,behavior-macro";
