@@ -30,9 +30,17 @@
 
 / {
     scroll_encoder: scroll_encoder {
-        compatible = "zmk,behavior-sensor-rotate";
-        #sensor-binding-cells = <0>;
-        bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+        compatible = "zmk,behavior-sensor-rotate-var";
+        #sensor-binding-cells = <2>;
+        bindings = <&msc>, <&msc>;
+
+        tap-ms = <100>;
+    };
+
+    rot_kp: sensor_rotate_kp {
+        compatible = "zmk,behavior-sensor-rotate-var";
+        #sensor-binding-cells = <2>;
+        bindings = <&kp>, <&kp>;
 
         tap-ms = <100>;
     };
@@ -82,6 +90,42 @@
             #binding-cells = <0>;
             tapping-term-ms = <200>;
             bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>, <&tog 4>, <&tog 5>;
+        };
+
+        /* Tap-Dance: Esc or Ark Ghost Macro */
+
+        td_esc_ghost: td_Esc_Ark_Ghost_Macro {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp ESC>, <&Ghost>;
+        };
+
+        /* Tap-Dance: Tab or Ark Walk Macro */
+
+        td_tab_walk: td_Tab_Ark_Walk_Macro {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp TAB>, <&Walk>;
+        };
+
+        /* Tap-Dance: Caps or Ark Gamma Macros */
+
+        td_caps_gam: td_Caps_Ark_Gamma_Macros {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp CAPS>, <&Gamma2>, <&Gamma2_5>;
+        };
+
+        /* Tap-Dance: Shift or Ark SaveWorld Macro */
+
+        td_shift_savewrld: td_Shift_Ark_SaveWorld_Macro {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp LSHFT>, <&SaveWorld>;
         };
     };
 
@@ -162,19 +206,19 @@
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOL_DN>;
-            display-name = "LAYER0";
+            display-name = "Base";
         };
 
         layer_1 {
             bindings = <
-&kp ESC			 &kp F1             	 &kp F2                   &kp F3           &kp F4     &kp F5       &mmv MOVE_UP     &kp ESC        &kp KP_NUMLOCK  &kp KP_DIVIDE  &kp KP_MULTIPLY  &kp BACKSPACE  &kp DELETE
+&td_BT			 &kp F1             	 &kp F2                   &kp F3           &kp F4     &kp F5       &mmv MOVE_UP     &kp ESC        &kp KP_NUMLOCK  &kp KP_DIVIDE  &kp KP_MULTIPLY  &kp BACKSPACE  &kp DELETE
 &trans  		 &kp GRAVE          	 &kp LS(LC(W))            &mkp MCLK        &mkp RCLK  &mkp MB4     &mmv MOVE_DOWN   &kp LC(PG_UP)  &kp KP_N7       &kp KP_N8      &kp KP_N9        &kp KP_MINUS   &kp EQUAL
 &rgb_ug RGB_BRD  &rgb_ug RGB_BRI    	 &kp LC(X)                &kp LC(C)        &kp LC(V)  &kp LA(C)    &mmv MOVE_LEFT   &kp LC(PG_DN)  &kp KP_N4       &kp KP_N5      &kp KP_N6        &kp KP_PLUS    &kp HOME
 &kp LSHFT   	 &kp LBKT                &kp RBKT                 &rgb_ug RGB_BRI  &kp LC(X)  &kp LC(V)    &mmv MOVE_RIGHT  &kp LA(C)  	   &kp KP_N1       &kp KP_N2      &kp KP_N3        &kp KP_ENTER   &kp END
 &rgb_ug RGB_TOG  &kp LG(LS(LEFT_ARROW))  &kp LG(LS(RIGHT_ARROW))  &trans           &trans     &trans       &mkp LCLK        &td_mo_tog_1   &kp LSHFT       &kp KP_N0      &kp ENTER        &kp KP_DOT
             >;
 
-            display-name = "layer1";
+            display-name = "NumPad";
             sensor-bindings = <&win_move_encoder>;
         };
 
@@ -187,8 +231,8 @@
 &kp C_MUTE      &trans          &trans          &trans          &trans          &trans          &mkp LCLK           &trans              &trans              &td_mo_tog_2    &trans          &trans
             >;
 
-            display-name = "layer2";
-            sensor-bindings = <&scroll_encoder>;
+            display-name = "Shortcuts";
+            sensor-bindings = <&scroll_encoder SCRL_DOWN SCRL_UP>;
         };
 
         layer_3 {
@@ -200,21 +244,21 @@
 &trans       &trans       &trans       &trans           &trans          &trans                   &mkp LCLK          &trans            &trans          &trans           &trans       &trans
             >;
 
-            display-name = "layer3";
-            sensor-bindings = <&scroll_encoder>;
+            display-name = "Layer3";
+            sensor-bindings = <&scroll_encoder SCRL_DOWN SCRL_UP>;
         };
 
-        layer_4 {
+        Ark_SA_1 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&td_esc_ghost       &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&td_tab_walk        &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&td_caps_gam        &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&td_shift_savewrld  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans              &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
-            display-name = "layer4";
-            sensor-bindings = <&scroll_encoder>;
+            display-name = "Ark: SA";
+            sensor-bindings = <&scroll_encoder SCRL_DOWN SCRL_UP>;
         };
     };
 };
