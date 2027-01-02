@@ -46,7 +46,7 @@
     };
 
     behaviors {
-        /* 1. Hold-Tap: must use #binding-cells = <2> and parameterless bindings */
+        /* Hold-Tap: must use #binding-cells = <2> and parameterless bindings */
 
         mo_none: mo_none {
             compatible = "zmk,behavior-hold-tap";
@@ -57,7 +57,16 @@
             bindings = <&mo>, <&none>;
         };
 
-        /* 2. Tap-Dance: pass layer 1 and a dummy 0 for &none */
+        /* Tap-Dance: BlueTooth profile based on number of taps */
+
+        td_BT: td_BT_Profile {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&bt BT_SEL 0>, <&bt BT_SEL 1>, <&bt BT_SEL 2>, <&bt BT_SEL 3>, <&bt BT_SEL 4>;
+        };
+
+        /* Tap-Dance: pass layer 1 and a dummy 0 for &none */
 
         td_mo_tog_1: td_mo_tog_1 {
             compatible = "zmk,behavior-tap-dance";
@@ -66,13 +75,13 @@
             bindings = <&mo_none 1 0>, <&tog 1>, <&tog 2>, <&tog 3>, <&tog 4>;
         };
 
-        /* 3. Tap-Dance: pass layer 2 and a dummy 0 for &none */
+        /* Tap-Dance: pass layer 2 and a dummy 0 for &none */
 
         td_mo_tog_2: td_mo_tog_2 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>, <&tog 4>;
+            bindings = <&mo_none 2 0>, <&tog 2>, <&tog 3>, <&tog 4>, <&tog 5>;
         };
     };
 
